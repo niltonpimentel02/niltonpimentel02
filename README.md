@@ -5,14 +5,14 @@
 <div align="center">
   <img
     alt="Top Languages"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=niltonpimentel02&layout=compact&title_color=3382ed&text_color=c9d1d9&icon_color=3382ed&bg_color=0d1117&hide_border=true&locale=en&custom_title=Nilton+Pimentel's+Top+Languages"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=niltonpimentel02&layout=compact&title_color=3382ed&text_color=c9d1d9&icon_color=3382ed&bg_color=0d1117&hide_border=true&locale=en&custom_title=Nilton+Pimentel's+Top+Languages"
   />
 </div>
 
 <div align="center">
   <img
     alt="GitHub Stats"
-    src="https://github-readme-stats.vercel.app/api?username=niltonpimentel02&show_icons=true&count_private=true&include_all_commits=true&rank_icon=percentile&hide_border=true&title_color=3382ed&icon_color=3382ed&text_color=c9d1d9&bg_color=0d1117"
+    src="https://github-stats-extended.vercel.app/api?username=niltonpimentel02&show_icons=true&count_private=true&include_all_commits=true&rank_icon=percentile&hide_border=true&title_color=3382ed&icon_color=3382ed&text_color=c9d1d9&bg_color=0d1117"
   /> 
 </div>
 
